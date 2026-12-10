@@ -51,6 +51,6 @@ Sincerely,
 Joel Cruz Cabrera
 Santa Cruz de Tenerife, Canary Islands, Spain
 ORCID: 0009-0005-4048-1237
-tf.joel.work@gmail.com
+oficial@kodamaseclabs.com
 
 Enclosures: paper.pdf, verify.py
