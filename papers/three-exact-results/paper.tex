@@ -1,10 +1,12 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm}\usepackage{geometry}\usepackage{xcolor}
-\usepackage{hyperref}\usepackage{microtype}\usepackage{enumitem}\usepackage{booktabs}
+\usepackage{hyperref}\usepackage{microtype}
+\usepackage{enumitem}\usepackage{booktabs}
 \geometry{margin=2.5cm}
 \hypersetup{colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,
-            urlcolor=blue!55!black}
+            urlcolor=blue!55!black,pdfproducer={pdfTeX},pdfcreator={LaTeX}}
+\pdfsuppressptexinfo=-1\pdfinfoomitdate=1\pdftrailerid{}
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -22,7 +24,7 @@ Valuation Equidistribution, Fermat Bases,\\ and a Transcendental Density Constan
 \author{Joel Cruz Cabrera\\
 \small Santa Cruz de Tenerife, Canary Islands, Spain\\
 \small\texttt{oficial@kodamaseclabs.com}\quad ORCID: 0009-0005-4048-1237}
-\date{July 2026}
+\date{July 2026; revised December 2026}
 
 \begin{document}\maketitle
 
@@ -357,7 +359,9 @@ transcendence when $\alpha$ has unbounded partial quotients, and later by
 Danilov~\cite{danilov}, Davison~\cite{davison} and Adams--Davison~\cite{adamsdavison}, the last
 of whom give the continued fraction of $(b-1)\sum_{n\ge1} b^{-\lfloor n\alpha\rfloor}$
 explicitly for every irrational $\alpha$. What is specific here is only that this member of
-the family, with $b=2$ and $\alpha=\log_2 3$, is the one the Collatz observable produces.
+the family, with $b=2$ and $\alpha=\log_2 3$, is the one the Collatz observable produces. Its
+decimal expansion and its continued fraction are entries A401012 and A402278 of the OEIS
+\cite{oeis401012,oeis402278}.
 \end{remark}
 
 \section{No finite-residue reduction}\label{sec:nofinite}
@@ -503,6 +507,10 @@ Proc. Amer. Math. Soc. \textbf{63} (1977), 29--32. doi:10.1090/S0002-9939-1977-0
 \bibitem{adamsdavison} W.~W. Adams and J.~L. Davison, \emph{A remarkable class of continued
 fractions}, Proc. Amer. Math. Soc. \textbf{65} (1977), 194--198.
 doi:10.1090/S0002-9939-1977-0441879-4.
+\bibitem{oeis401012} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer
+Sequences}, sequence A401012, \url{https://oeis.org/A401012}.
+\bibitem{oeis402278} OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer
+Sequences}, sequence A402278, \url{https://oeis.org/A402278}.
 \end{thebibliography}
 
 \end{document}
